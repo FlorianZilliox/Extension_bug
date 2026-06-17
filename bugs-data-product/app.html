@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Bugs - Data Product</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body class="page">
+  <header class="top">
+    <span class="top__pulse" id="pulse"></span>
+    <span class="top__brand">Bugs</span>
+    <span class="top__sub">data product</span>
+    <span class="top__spacer"></span>
+    <span class="meta-fresh" id="foot-fresh">Prêt</span>
+    <span class="src hidden" id="foot-src"></span>
+    <button class="theme-toggle" id="btn-theme" type="button" title="Thème clair / sombre" aria-label="Basculer le thème clair ou sombre">
+      <span class="theme-toggle__icon theme-toggle__icon--dark">☾</span>
+      <span class="theme-toggle__icon theme-toggle__icon--light">☀</span>
+    </button>
+  </header>
+
+  <section class="panel">
+    <div class="wrap form">
+      <div class="field field--key">
+        <label for="f-project">Projet</label>
+        <select id="f-project">
+          <option value="DE">DE · Exposer</option>
+          <option value="DM">DM · Monétiser</option>
+          <option value="AUT">AUT · Automatiser</option>
+          <option value="DI">DI · Personnaliser</option>
+          <option value="DSD">DSD · Stack Data</option>
+          <option value="ENG">ENG · Engager</option>
+        </select>
+      </div>
+      <div class="field field--comp">
+        <label for="f-component">Composant</label>
+        <select id="f-component">
+          <option value="">Tous les composants</option>
+        </select>
+        <span class="field__hint" id="comp-hint"></span>
+      </div>
+      <div class="field">
+        <label for="f-from">Du</label>
+        <input id="f-from" type="date" />
+      </div>
+      <div class="field">
+        <label for="f-to">Au</label>
+        <input id="f-to" type="date" />
+      </div>
+      <div class="field field--go">
+        <button class="btn btn--primary" id="btn-run">Analyser</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div id="content"></div>
+  </main>
+
+  <script src="core.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

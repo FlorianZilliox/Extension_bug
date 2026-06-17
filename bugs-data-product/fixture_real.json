@@ -1,0 +1,506 @@
+[
+{
+"key": "DE-645",
+"issuetype": "Story",
+"created": "2026-06-08T10:41:02.484+0200",
+"closed": "2026-06-17T10:18:00.975+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-633",
+"issuetype": "Story",
+"created": "2026-06-05T11:40:05.184+0200",
+"closed": "2026-06-17T10:17:17.332+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-642",
+"issuetype": "Story",
+"created": "2026-06-05T14:03:10.663+0200",
+"closed": "2026-06-17T10:15:35.977+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-641",
+"issuetype": "Story",
+"created": "2026-06-05T14:01:56.993+0200",
+"closed": "2026-06-17T10:14:53.721+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-648",
+"issuetype": "Story",
+"created": "2026-06-08T13:21:52.062+0200",
+"closed": "2026-06-17T10:14:16.723+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-605",
+"issuetype": "Story",
+"created": "2026-05-29T17:24:55.339+0200",
+"closed": "2026-06-17T10:13:34.323+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-675",
+"issuetype": "Bug",
+"created": "2026-06-15T18:38:49.556+0200",
+"closed": "2026-06-17T10:10:17.385+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-540",
+"issuetype": "Story",
+"created": "2026-03-27T16:34:22.340+0100",
+"closed": "2026-06-15T15:58:32.618+0200",
+"components": [
+"Le Hub Data"
+]
+},
+{
+"key": "DE-632",
+"issuetype": "Story",
+"created": "2026-06-05T11:39:54.899+0200",
+"closed": "2026-06-15T09:35:38.086+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-603",
+"issuetype": "Story",
+"created": "2026-05-29T12:04:41.385+0200",
+"closed": "2026-06-14T15:28:13.390+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-654",
+"issuetype": "Story",
+"created": "2026-06-08T14:32:10.373+0200",
+"closed": "2026-06-11T10:58:52.370+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-508",
+"issuetype": "Story",
+"created": "2026-03-11T14:50:37.885+0100",
+"closed": "2026-06-10T10:39:46.528+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-507",
+"issuetype": "Story",
+"created": "2026-03-11T14:46:10.533+0100",
+"closed": "2026-06-10T10:39:43.394+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-598",
+"issuetype": "Story",
+"created": "2026-05-26T15:33:07.698+0200",
+"closed": "2026-06-08T18:59:44.312+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-615",
+"issuetype": "Story",
+"created": "2026-05-29T16:55:50.514+0200",
+"closed": "2026-06-08T10:12:08.636+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-612",
+"issuetype": "Story",
+"created": "2026-06-03T10:27:31.256+0200",
+"closed": "2026-06-08T09:53:52.645+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-506",
+"issuetype": "Story",
+"created": "2026-03-11T14:38:06.587+0100",
+"closed": "2026-06-08T09:40:14.919+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-482",
+"issuetype": "Story",
+"created": "2026-03-09T15:59:11.157+0100",
+"closed": "2026-06-08T09:40:00.033+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-599",
+"issuetype": "Story",
+"created": "2026-05-27T13:50:21.662+0200",
+"closed": "2026-06-05T15:54:14.368+0200",
+"components": [
+"Graph:ID​"
+]
+},
+{
+"key": "DE-593",
+"issuetype": "Story",
+"created": "2026-05-21T15:25:39.471+0200",
+"closed": "2026-06-05T09:37:54.460+0200",
+"components": [
+"Graph:ID​"
+]
+},
+{
+"key": "DE-616",
+"issuetype": "Story",
+"created": "2026-05-29T17:05:39.176+0200",
+"closed": "2026-06-04T15:11:56.427+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-606",
+"issuetype": "Story",
+"created": "2026-06-01T09:55:26.985+0200",
+"closed": "2026-06-04T15:11:56.406+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-608",
+"issuetype": "Bug",
+"created": "2026-06-01T12:08:10.797+0200",
+"closed": "2026-06-04T10:06:09.477+0200",
+"components": [
+"Le Hub Data"
+]
+},
+{
+"key": "DE-611",
+"issuetype": "Bug",
+"created": "2026-06-03T10:21:44.052+0200",
+"closed": "2026-06-03T16:25:39.285+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-597",
+"issuetype": "Story",
+"created": "2026-05-22T11:09:27.171+0200",
+"closed": "2026-06-03T15:23:11.443+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-458",
+"issuetype": "Story",
+"created": "2026-03-02T16:41:49.762+0100",
+"closed": "2026-06-02T17:05:53.670+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-609",
+"issuetype": "Bug",
+"created": "2026-06-01T16:21:14.553+0200",
+"closed": "2026-06-02T10:26:33.377+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-602",
+"issuetype": "Story",
+"created": "2026-05-29T11:10:18.685+0200",
+"closed": "2026-06-02T10:11:49.281+0200",
+"components": [
+"Le Hub Data"
+]
+},
+{
+"key": "DE-594",
+"issuetype": "Story",
+"created": "2026-05-21T15:28:14.614+0200",
+"closed": "2026-06-02T10:09:43.914+0200",
+"components": [
+"Graph:ID​"
+]
+},
+{
+"key": "DE-595",
+"issuetype": "Story",
+"created": "2026-05-21T15:31:04.547+0200",
+"closed": "2026-06-02T10:09:36.331+0200",
+"components": [
+"Graph:ID​"
+]
+},
+{
+"key": "DE-584",
+"issuetype": "Story",
+"created": "2026-05-07T11:44:28.328+0200",
+"closed": "2026-06-01T10:17:38.062+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-582",
+"issuetype": "Bug",
+"created": "2026-05-05T14:09:49.332+0200",
+"closed": "2026-05-29T14:14:46.501+0200",
+"components": [
+"Graph:ID​"
+]
+},
+{
+"key": "DE-601",
+"issuetype": "Bug",
+"created": "2026-05-28T10:23:55.813+0200",
+"closed": "2026-05-29T10:17:36.128+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-588",
+"issuetype": "Story",
+"created": "2026-05-12T11:26:48.226+0200",
+"closed": "2026-05-26T14:13:15.001+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-596",
+"issuetype": "Story",
+"created": "2026-05-22T11:04:11.804+0200",
+"closed": "2026-05-26T14:08:59.184+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-559",
+"issuetype": "Story",
+"created": "2026-04-13T10:33:51.866+0200",
+"closed": "2026-05-22T11:07:44.402+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-589",
+"issuetype": "Story",
+"created": "2026-05-15T10:13:09.844+0200",
+"closed": "2026-05-21T10:20:10.329+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-585",
+"issuetype": "Story",
+"created": "2026-05-07T11:48:05.565+0200",
+"closed": "2026-05-21T10:18:14.646+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-590",
+"issuetype": "Story",
+"created": "2026-05-15T10:21:50.581+0200",
+"closed": "2026-05-21T10:16:24.924+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-451",
+"issuetype": "Story",
+"created": "2026-02-27T12:14:08.839+0100",
+"closed": "2026-05-20T12:08:00.851+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-523",
+"issuetype": "Story",
+"created": "2026-03-12T17:45:54.840+0100",
+"closed": "2026-05-20T10:07:40.150+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-524",
+"issuetype": "Story",
+"created": "2026-03-13T10:31:00.980+0100",
+"closed": "2026-05-20T09:50:58.527+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-570",
+"issuetype": "Story",
+"created": "2026-04-23T15:18:23.336+0200",
+"closed": "2026-05-20T09:50:47.414+0200",
+"components": [
+"Graph:ID​"
+]
+},
+{
+"key": "DE-432",
+"issuetype": "Story",
+"created": "2026-02-13T11:05:43.317+0100",
+"closed": "2026-05-12T10:56:04.139+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-581",
+"issuetype": "Bug",
+"created": "2026-05-05T11:25:23.713+0200",
+"closed": "2026-05-11T17:36:29.963+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-580",
+"issuetype": "Bug",
+"created": "2026-05-05T10:52:58.560+0200",
+"closed": "2026-05-11T09:54:29.717+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-499",
+"issuetype": "Story",
+"created": "2026-03-10T11:55:55.295+0100",
+"closed": "2026-05-11T09:47:00.065+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-568",
+"issuetype": "Story",
+"created": "2026-04-23T14:53:40.321+0200",
+"closed": "2026-05-08T14:58:44.349+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-557",
+"issuetype": "Story",
+"created": "2026-04-10T17:49:54.728+0200",
+"closed": "2026-05-07T11:54:11.311+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-553",
+"issuetype": "Story",
+"created": "2026-04-08T14:59:59.526+0200",
+"closed": "2026-05-07T11:44:56.460+0200",
+"components": [
+"Le Hub Data"
+]
+},
+{
+"key": "DE-576",
+"issuetype": "Story",
+"created": "2026-04-27T12:01:37.954+0200",
+"closed": "2026-05-07T11:26:19.522+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-573",
+"issuetype": "Story",
+"created": "2026-04-24T10:25:13.906+0200",
+"closed": "2026-05-07T11:25:27.384+0200",
+"components": [
+"Autopilot Agentic"
+]
+},
+{
+"key": "DE-567",
+"issuetype": "Story",
+"created": "2026-04-23T13:46:12.856+0200",
+"closed": "2026-05-07T10:44:35.894+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-578",
+"issuetype": "Bug",
+"created": "2026-05-04T10:00:59.539+0200",
+"closed": "2026-05-05T16:55:39.622+0200",
+"components": [
+"Le Hub Data"
+]
+},
+{
+"key": "DE-21",
+"issuetype": "Story",
+"created": "2025-06-27T16:59:39.645+0200",
+"closed": "2026-05-04T12:15:48.384+0200",
+"components": [
+"Dashboarding"
+]
+},
+{
+"key": "DE-163",
+"issuetype": "Story",
+"created": "2025-09-26T15:33:39.403+0200",
+"closed": "2026-05-04T12:14:51.126+0200",
+"components": [
+"Dashboarding"
+]
+}
+]
